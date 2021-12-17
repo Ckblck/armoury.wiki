@@ -1,5 +1,3 @@
-# Introduction
-
 Armory differs itself from other libraries due to the fact that it does not make use of inventory listeners to trigger the events.
 
 ## Packets
