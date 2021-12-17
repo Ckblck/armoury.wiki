@@ -20,6 +20,6 @@ repositories {
 
 ```Groovy
 dependencies {
-    implementation group: 'com.github.ckblck', name: armoury, version: '1.0-SNAPSHOT'
+    implementation group: 'com.github.ckblck', name: 'armoury', version: '1.0-SNAPSHOT'
 }
 ```
