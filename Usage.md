@@ -1,4 +1,4 @@
-**1.** The library must be initialized. Normally this is done within your plugin's `onEnable` method.
+**1.** The library must be initialized. This is normally done within your plugin's `onEnable` method.
 
    ```Java
    @Override
