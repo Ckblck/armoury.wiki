@@ -1,5 +1,5 @@
 ____**Getting Started**____
-* [Introduction](https://github.com/Ckblck/armoury/wiki/Introduction)
+* [Introduction](https://github.com/Ckblck/armoury/wiki)
 * [Implementation](https://github.com/Ckblck/armoury/wiki/Implementation)
 * [Usage](https://github.com/Ckblck/armoury/wiki/Usage)
 * [Recomendations](https://github.com/Ckblck/armoury/wiki/Recomendations)
