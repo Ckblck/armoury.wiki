@@ -1,5 +1,6 @@
 Armoury differs itself from other libraries due to the fact that it does not rely solely on inventory listeners to trigger events.
-In contrast to popular libraries, it can support armour equipment dispensers from as early as versions 1.9.
+
+In contrast to popular libraries, it can detect armour being equipped by dispensers from as early as versions 1.9.
 
 ## Packets
 
