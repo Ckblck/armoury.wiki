@@ -1,3 +1,5 @@
+> It is **highly recommended** to take a look at the Recommendations page after understanding the usage.
+
 **1.** The library must be initialized. This is normally done within your plugin's `onEnable` method.
 
    ```Java
@@ -43,4 +45,4 @@
              )
      ));
      ```
-     > Note: it is not needed to use `ApiDispatcher#unhook()` when the plugin disables.
+     > Note: it is not necessary to call `ApiDispatcher#unhook()` when the plugin disables.
