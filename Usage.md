@@ -11,7 +11,7 @@
 
 
 **2.** You may listen to the events in two alternative ways:
-   * By listening to the event:
+   * In the conventional way:
 
      ```Java
      Listener listener = new Listener() {
