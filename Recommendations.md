@@ -29,4 +29,6 @@ When this happens, there are two possibilities:
      }
      ```
 
+It is up to the developer to determine how these situations should be handled. The library will always provide the complete array of armour pieces a player is wearing. In most cases, only one armour slot gets modified.
+
 > This information is compulsory to be borne in mind, as these situations will occasionally happen.
