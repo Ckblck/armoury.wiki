@@ -1,5 +1,7 @@
 ### Maven
 
+> Find all the available versions at https://github.com/Ckblck/armoury/tags
+
 ```XML
 <repository>
     <id>jitpack.io</id>
@@ -13,7 +15,6 @@
     <artifactId>armoury</artifactId>
     <version>1.0.0</version>
 </dependency>
-<!-- Find available versions at https://github.com/Ckblck/armoury/tags -->
 ```
 
 ### Gradle
@@ -27,6 +28,5 @@ repositories {
 ```Groovy
 dependencies {
     implementation group: 'com.github.ckblck', name: 'armoury', version: '1.0.0'
-    // Find available versions at https://github.com/Ckblck/armoury/tags
 }
 ```
