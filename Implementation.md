@@ -1,14 +1,18 @@
 ### Maven
 
 ```XML
+<repository>
+    <id>jitpack.io</id>
+    <url>https://jitpack.io</url>
+</repository>
+
 <dependency>
     <groupId>com.github.ckblck</groupId>
     <artifactId>armoury</artifactId>
-    <version>1.0-SNAPSHOT</version>
+    <version>1.0.0</version>
 </dependency>
 ```
 
-> Repositories are not needed as the library is uploaded at Maven Central.
 ### Gradle
 
 ```Groovy
@@ -18,7 +22,11 @@ repositories {
 ```
 
 ```Groovy
+repositories {
+    maven { url 'https://jitpack.io' }
+}
+
 dependencies {
-    implementation group: 'com.github.ckblck', name: 'armoury', version: '1.0-SNAPSHOT'
+    implementation group: 'com.github.ckblck', name: 'armoury', version: '1.0.0'
 }
 ```
